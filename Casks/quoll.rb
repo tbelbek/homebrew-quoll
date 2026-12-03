@@ -1,6 +1,6 @@
 cask "quoll" do
-  version "0.5.0"
-  sha256 "cbdd53121c3d1624443cea0395380ec50893f6fb1da0a68ef75e7a129a987e18"
+  version "0.5.1"
+  sha256 "71d72acf042138a1f0995ca731e19e88f14d3384dba23f61c9ba9b4986f2c51e"
 
   url "https://github.com/tbelbek/quoll/releases/download/v#{version}/Quoll-#{version}-macos-universal.zip"
   name "Quoll"
